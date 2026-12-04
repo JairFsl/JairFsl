@@ -16,8 +16,17 @@
 - 📱 **Mobile developer** focused on React Native (Expo and bare workflow), shipping apps to production.
 - 🌐 **Full stack** with Next.js on the front and Node.js + PostgreSQL/Prisma on the back.
 - 💼 Currently: **Mobile and Frontend Developer** at **BoraUp**
+- 🔒 Most of my professional work lives in private repositories.
 - 🎯 Open to: **mobile / full stack roles** (remote or hybrid)
-- 🌎 Based in Brazil · Portuguese (native) · English (B2 - C1)
+- 🌎 Based in Brazil · Portuguese (native) · English (B2+)
+
+<!-- Se o app da BoraUp (ou outro) estiver publicado e puder ser divulgado, descomente e preencha:
+### 📲 Apps in production
+
+| App | Role | Links |
+|---|---|---|
+| **NOME DO APP** | Built the mobile app with React Native/Expo, from features to store release | [App Store](LINK) · [Google Play](LINK) |
+-->
 
 ### 🛠️ Tech stack
 
@@ -45,10 +54,9 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**iFood Clone**](https://github.com/JairFsl/NextJS-Ifood-clone-FSW) | Food delivery web app: restaurants, cart, orders, favorites and Google login. [Live demo](LINK_DEPLOY) | Next.js · Prisma · PostgreSQL · NextAuth |
 | [**React Native Kanban Board**](https://github.com/JairFsl/react-native-kanban-board) | Drag-and-drop Kanban for React Native — fork extended with custom column headers, per-column colors and list performance fixes. | React Native · Gesture Handler · TypeScript |
-| [**NLW Expert (mobile)**](https://github.com/JairFsl/RN-NLWExpert) | Food ordering app built during Rocketseat's NLW Expert. | Expo · Expo Router · NativeWind |
-| [**Auth Next.js**](https://github.com/JairFsl/Auth-NextJS) | Authentication flow with form validation. | Next.js · React Hook Form · Zod |
+| [**iFood Clone**](https://github.com/JairFsl/NextJS-Ifood-clone-FSW) | Food delivery web app: restaurants, search, cart, orders, favorites and Google login. | Next.js · Prisma · PostgreSQL · NextAuth |
+| [**NLW Expert (mobile)**](https://github.com/JairFsl/RN-NLWExpert) | Food menu app built during Rocketseat's NLW Expert *(in progress)*. | Expo · Expo Router · NativeWind |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JairFsl/JairFsl/output/github-snake-dark.svg" />
