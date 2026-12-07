@@ -56,7 +56,6 @@
 |---|---|---|
 | [**React Native Kanban Board**](https://github.com/JairFsl/react-native-kanban-board) | Drag-and-drop Kanban for React Native — fork extended with custom column headers, per-column colors and list performance fixes. | React Native · Gesture Handler · TypeScript |
 | [**iFood Clone**](https://github.com/JairFsl/NextJS-Ifood-clone-FSW) | Food delivery web app: restaurants, search, cart, orders, favorites and Google login. | Next.js · Prisma · PostgreSQL · NextAuth |
-| [**NLW Expert (mobile)**](https://github.com/JairFsl/RN-NLWExpert) | Food menu app built during Rocketseat's NLW Expert *(in progress)*. | Expo · Expo Router · NativeWind |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JairFsl/JairFsl/output/github-snake-dark.svg" />
