@@ -1,7 +1,8 @@
-<h1 align="center">Hi, I'm Jair Francisco 👋</h1>
 <p align="center">
-  <b>Mobile & Full Stack Developer</b> · React Native · TypeScript · Node.js · Next.js<br/>
-  I build mobile and web apps end to end — from the API and database to publishing on the App Store and Google Play.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JairFsl/JairFsl/readme-assets/terminal-dark.svg" />
+    <img alt="Jair Francisco da Silva, Mobile & Full Stack Developer (React Native, TypeScript, Next.js)" src="https://raw.githubusercontent.com/JairFsl/JairFsl/readme-assets/terminal-light.svg" width="840" />
+  </picture>
 </p>
 
 <p align="center">
@@ -9,55 +10,55 @@
   <a href="mailto:jairfrancisco2018@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
----
+### `~/about`
 
-### 🚀 About me
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JairFsl/JairFsl/readme-assets/about-dark.svg" />
+    <img alt="Mobile & Frontend Developer at BoraUp. Mobile: React Native, Expo, EAS. Web: Next.js, React, Tailwind CSS. Back end: Node.js, PostgreSQL, Prisma. Open to mobile / full stack roles (remote or hybrid). Portuguese and English (B2+), based in Brazil." src="https://raw.githubusercontent.com/JairFsl/JairFsl/readme-assets/about-light.svg" width="840" />
+  </picture>
+</p>
 
-- 📱 **Mobile developer** focused on React Native (Expo and bare workflow), shipping apps to production.
-- 🌐 **Full stack** with Next.js on the front and Node.js + PostgreSQL/Prisma on the back.
-- 💼 Currently: **Mobile and Frontend Developer** at **BoraUp**
-- 🔒 Most of my professional work lives in private repositories.
-- 🎯 Open to: **mobile / full stack roles** (remote or hybrid)
-- 🌎 Based in Brazil · Portuguese (native) · English (B2+)
+> 🔒 Most of my professional work lives in private repositories.
 
 <!-- Se o app da BoraUp (ou outro) estiver publicado e puder ser divulgado, descomente e preencha:
-### 📲 Apps in production
+### `~/apps-in-production`
 
 | App | Role | Links |
 |---|---|---|
 | **NOME DO APP** | Built the mobile app with React Native/Expo, from features to store release | [App Store](LINK) · [Google Play](LINK) |
 -->
 
-### 🛠️ Tech stack
+### `~/projects`
 
-**Mobile:**
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+<p align="center">
+  <a href="https://github.com/JairFsl/project-six">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JairFsl/JairFsl/readme-assets/project-dia-do-aluguel-dark.svg" />
+      <img alt="Dia do Aluguel: 2D pixel-art platformer for the browser (Phaser 4, Vite, JavaScript)" src="https://raw.githubusercontent.com/JairFsl/JairFsl/readme-assets/project-dia-do-aluguel-light.svg" width="840" />
+    </picture>
+  </a>
+  <a href="https://github.com/JairFsl/react-native-kanban-board">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JairFsl/JairFsl/readme-assets/project-rn-kanban-board-dark.svg" />
+      <img alt="React Native Kanban Board: drag-and-drop board, extended fork (React Native, Gesture Handler, TypeScript)" src="https://raw.githubusercontent.com/JairFsl/JairFsl/readme-assets/project-rn-kanban-board-light.svg" width="840" />
+    </picture>
+  </a>
+  <a href="https://github.com/JairFsl/NextJS-Ifood-clone-FSW">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JairFsl/JairFsl/readme-assets/project-ifood-clone-dark.svg" />
+      <img alt="iFood Clone: food delivery web app (Next.js, Prisma, PostgreSQL, NextAuth)" src="https://raw.githubusercontent.com/JairFsl/JairFsl/readme-assets/project-ifood-clone-light.svg" width="840" />
+    </picture>
+  </a>
+</p>
 
-**Front end:**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<p align="center">
+  🎮 <a href="https://diadoaluguel.pages.dev"><b>Play Dia do Aluguel</b></a> in your browser
+</p>
 
-**Back end & data:**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-**Tooling:**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![EAS](https://img.shields.io/badge/EAS_Build-000020?style=flat-square&logo=expo&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-
-### ⭐ Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**React Native Kanban Board**](https://github.com/JairFsl/react-native-kanban-board) | Drag-and-drop Kanban for React Native — fork extended with custom column headers, per-column colors and list performance fixes. | React Native · Gesture Handler · TypeScript |
-| [**iFood Clone**](https://github.com/JairFsl/NextJS-Ifood-clone-FSW) | Food delivery web app: restaurants, search, cart, orders, favorites and Google login. | Next.js · Prisma · PostgreSQL · NextAuth |
+### `~/contributions`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JairFsl/JairFsl/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JairFsl/JairFsl/readme-assets/../output/github-snake-dark.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/JairFsl/JairFsl/output/github-snake.svg" />
 </picture>
